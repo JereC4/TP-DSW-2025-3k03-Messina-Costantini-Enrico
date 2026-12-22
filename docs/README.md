@@ -13,6 +13,7 @@ Punto de entrada de la documentación exigida por la cátedra. Todo en Markdown 
 | Propuesta actualizada (tema, modelo, alcance) | [../proposal.md](../proposal.md) |
 | Modelo de dominio: glosario, DER (Mermaid), reglas y limitaciones | [modelo.md](modelo.md) |
 | Auditoría de coherencia del negocio: los 53 hallazgos y cómo se resolvieron | [auditoria.md](auditoria.md) |
+| Seguridad, autenticación/autorización y validación: estado vigente y guía para features nuevas | [seguridad.md](seguridad.md) |
 | Links a los PR | [pull-requests.md](pull-requests.md) |
 | Instrucciones de instalación y ejecución | [instalacion.md](instalacion.md) |
 | Registro de coordinación y avance por hito | [minutas/](minutas/) |
