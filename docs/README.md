@@ -1,10 +1,10 @@
 # Documentación — AgroApp (TP DSW 2025, 3k03)
 
-Punto de entrada de la documentación exigida por la cátedra. Todo en Markdown dentro de este directorio.
+Punto de entrada de la documentación del proyecto. Todo en Markdown dentro de este directorio.
 
 ## Grupo
-* 53112 - Costantini, Jeremías
-* 52911 - Messina, Tiziano Leonel
+* Jeremías Costantini
+* Tiziano Leonel Messina
 
 ## Índice
 
@@ -19,7 +19,7 @@ Punto de entrada de la documentación exigida por la cátedra. Todo en Markdown 
 | Tracking de features, bugs e issues | [tracking.md](tracking.md) |
 | Documentación de la API (OpenAPI + Swagger UI) | [api/README.md](api/README.md) |
 | Evidencia de ejecución de tests automáticos | [tests/evidencia.md](tests/evidencia.md) |
-| Deploy, URLs y credenciales de demo | [deploy.md](deploy.md) |
+| Guía de deploy | [deploy.md](deploy.md) |
 | Video de demo | [video.md](video.md) · guion en [video-guion.md](video-guion.md) |
 | Pendientes y próximos pasos | [pendientes.md](pendientes.md) |
 
@@ -30,7 +30,7 @@ Plataforma que conecta **productores** agropecuarios con **contratistas** rurale
 ## Resumen técnico
 
 - **Arquitectura**: monorepo pnpm + Turborepo. Backend y frontend agnósticos, comunicados por una API REST con JSON documentada con OpenAPI.
-- **Backend** (`apps/server`): Node 22 + Express 5 + TypeScript. Capas por módulo: `router → controller → service → repository`. Validación con Zod en body, query y params; errores uniformes `{ code, message, details }`. Persistencia con **Prisma** sobre **MySQL** (Aiven en producción, Docker Percona en local) con `CHECK` constraints. Autenticación **JWT** propia con tres niveles de acceso (`ADMIN`, `PRODUCTOR`, `CONTRATISTA`) revalidados en cada request; `helmet`, rate limiting y CORS restringido. Ambientes vía `.env`.
+- **Backend** (`apps/server`): Node 22 + Express 5 + TypeScript. Capas por módulo: `router → controller → service → repository`. Validación con Zod en body, query y params; errores uniformes `{ code, message, details }`. Persistencia con **Prisma** sobre **MySQL** (Docker Percona en local) con `CHECK` constraints. Autenticación **JWT** propia con tres niveles de acceso (`ADMIN`, `PRODUCTOR`, `CONTRATISTA`) revalidados en cada request; `helmet`, rate limiting y CORS restringido. Ambientes vía `.env`.
 - **Frontend** (`apps/web`): React 18 + Vite + TypeScript + **Tailwind** (mobile-first, tema claro/oscuro), Framer Motion, Headless UI y Leaflet. React Router con `ProtectedRoute` por rol, contexto de auth, capa de servicios tipada en `src/api`, componentes con input/output properties, feedback con toasts y diálogos accesibles.
 - **Tests**: Vitest en back (114: unitarios + integración con Supertest sobre la DB) y front (24: componentes con Testing Library); **Playwright** para el e2e del negocio completo.
 

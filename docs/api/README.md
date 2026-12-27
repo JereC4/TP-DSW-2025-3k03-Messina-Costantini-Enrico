@@ -4,15 +4,15 @@ La API REST se documenta con **OpenAPI 3.0**, generada automáticamente desde lo
 
 | Recurso | URL |
 |:-|:-|
-| Swagger UI (interactivo) | https://tp-dsw-2025-3k03-messina-costantini.onrender.com/docs · local: http://localhost:3000/docs |
-| Documento OpenAPI (JSON) | https://tp-dsw-2025-3k03-messina-costantini.onrender.com/docs/openapi.json |
+| Swagger UI (interactivo) | http://localhost:3000/docs, con la app levantada en local |
+| Documento OpenAPI (JSON) | http://localhost:3000/docs/openapi.json |
 | Copia versionada en el repo | [openapi.json](openapi.json) |
 
 Regenerar la copia del repo: `pnpm --filter server docs:export`.
 
 ## Cómo probar endpoints protegidos
 
-1. `POST /auth/login` con un usuario demo (ver [../deploy.md](../deploy.md)).
+1. `POST /auth/login` con un usuario demo (ver [../instalacion.md](../instalacion.md#6-usuarios-de-prueba)).
 2. Copiar el `token` de la respuesta.
 3. En Swagger UI, botón **Authorize** → pegar el token. Todas las llamadas siguientes llevan `Authorization: Bearer <token>`.
 

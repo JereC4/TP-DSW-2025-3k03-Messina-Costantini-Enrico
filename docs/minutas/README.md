@@ -1,6 +1,6 @@
 # Minutas y registro de coordinación
 
-Grupo: **Tiziano Messina** (52911) y **Jeremías Costantini** (53112).
+Grupo: **Tiziano Messina** y **Jeremías Costantini**.
 
 ## Cómo se coordinó este trabajo, y cómo se armaron estas minutas
 
