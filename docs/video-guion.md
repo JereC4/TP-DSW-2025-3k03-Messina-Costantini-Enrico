@@ -1,6 +1,6 @@
 # Guion del video de demo (7 a 9 minutos)
 
-Grabar pantalla + voz sobre https://tp-dsw-2025-3k03-messina-costantini.vercel.app con los usuarios demo ([deploy.md](deploy.md)). Narran los dos: Jeremías los bloques del contratista (2 y 4) y Tiziano los del productor (3 y 5). Antes de grabar, abrir https://tp-dsw-2025-3k03-messina-costantini.onrender.com/health para despertar el backend (plan free de Render).
+Guion que se siguió para grabar el [video](video.md), sobre la versión publicada en ese momento, que hoy está fuera de servicio. El mismo recorrido se puede hacer en local con los usuarios de prueba ([instalacion.md](instalacion.md#6-usuarios-de-prueba)). Narran los dos: Jeremías los bloques del contratista (2 y 4) y Tiziano los del productor (3 y 5).
 
 ## 0. Presentación (30 s)
 - Quiénes somos, materia, comisión. Qué resuelve AgroApp: conecta productores con contratistas rurales, con precio por hectárea y seguimiento del trabajo.
@@ -31,7 +31,7 @@ Grabar pantalla + voz sobre https://tp-dsw-2025-3k03-messina-costantini.vercel.a
 ## 4. Contratista gestiona (1 min 30 s)
 - Ingresar como contratista: la campana de notificaciones muestra el aviso de la solicitud nueva; abrirlo. → **Aceptar** eligiendo fecha de inicio. Mostrar "Próximos trabajos" en el dashboard y, desde la solicitud, la ficha del campo con las solicitudes anteriores.
 - Volver a la solicitud → **Marcar completada**. Rechazar otra pendiente con motivo. *(CUU 3)*
-- En Swagger (https://tp-dsw-2025-3k03-messina-costantini.onrender.com/docs): Authorize con el token, ejecutar `PATCH /solicitudes/{id}/estado` con una transición inválida y mostrar el 409 `INVALID_TRANSITION`.
+- En Swagger (`/docs` en el backend): Authorize con el token, ejecutar `PATCH /solicitudes/{id}/estado` con una transición inválida y mostrar el 409 `INVALID_TRANSITION`.
 
 ## 5. Productor valora (45 s)
 - Ingresar como productor: la campana muestra los avisos de aceptada y completada. Abrir la solicitud completada, ver el historial con cada paso y su autor, y dar 5 estrellas con comentario. *(CUU 4)*

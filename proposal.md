@@ -2,14 +2,14 @@
 
 ## Grupo
 ### Integrantes
-* 53112 - Costantini, Jeremías
-* 52911 - Messina, Tiziano Leonel
+* Jeremías Costantini
+* Tiziano Leonel Messina
 
 ### Repositorios
 * [fullstack app (monorepo)](https://github.com/JereC4/TP-DSW-2025-3k03-Messina-Costantini-Enrico)
 * Pull requests: [docs/pull-requests.md](docs/pull-requests.md)
 * Documentación: [docs/README.md](docs/README.md)
-* Deploy: https://tp-dsw-2025-3k03-messina-costantini.vercel.app · API: https://tp-dsw-2025-3k03-messina-costantini.onrender.com · Swagger: https://tp-dsw-2025-3k03-messina-costantini.onrender.com/docs
+* Deploy: [docs/deploy.md](docs/deploy.md) (la demo pública está fuera de servicio desde diciembre de 2026)
 
 ## Tema
 ### Descripción

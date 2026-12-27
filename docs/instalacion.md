@@ -80,6 +80,7 @@ Con el contenedor de arriba, `DATABASE_URL="mysql://agro-dsw:agro-dsw@localhost:
 ## 4. Migrar y cargar datos de ejemplo
 
 ```bash
+pnpm --filter @repo/db build   # genera el cliente de Prisma y los tipos (sin esto falla el seed)
 pnpm db:migrate   # crea las tablas (prisma migrate dev)
 pnpm db:seed      # roles, provincias/localidades, categorías, insumos con precio, usuarios demo, campos, servicios, solicitudes en todos los estados y valoraciones
 ```
@@ -103,11 +104,18 @@ Para correr solo una parte: `pnpm --filter server dev` o `pnpm --filter web dev`
 
 ## 6. Usuarios de prueba
 
-| Rol | Email | Contraseña |
-|:-|:-|:-|
-| ADMIN | admin@agroapp.dev | Admin123! |
-| PRODUCTOR | productor@agroapp.dev | Productor123! |
-| CONTRATISTA | contratista@agroapp.dev | Contratista123! |
+> **Solo para uso local.** Son usuarios inventados que crea el seed, con contraseñas públicas en este repositorio. En una app publicada hay que cambiar esas contraseñas antes de abrirla ([deploy.md](deploy.md)).
+
+| Rol | Email | Contraseña | Quién es |
+|:-|:-|:-|:-|
+| ADMIN | admin@agroapp.dev | Admin123! | Ana Administradora |
+| PRODUCTOR | productor@agroapp.dev | Productor123! | Carlos Ferreyra (Pergamino), 2 campos |
+| PRODUCTOR | productora2@agroapp.dev | Productor123! | Lucía Bianchi (Rafaela), 1 campo |
+| CONTRATISTA | contratista@agroapp.dev | Contratista123! | Pedro Molina (Venado Tuerto), siembra y cosecha |
+| CONTRATISTA | contratista2@agroapp.dev | Contratista123! | Marta Giménez (Río Cuarto), pulverización y fertilización |
+| CONTRATISTA | contratista3@agroapp.dev | Contratista123! | Julián Sosa (Pergamino), laboreo y rollos |
+
+El seed (`packages/database/prisma/seed.ts`) carga además solicitudes en los cinco estados y dos valoraciones.
 
 ## 7. Tests
 

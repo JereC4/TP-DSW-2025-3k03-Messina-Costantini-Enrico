@@ -25,7 +25,7 @@ encima, que se organizó así:
 
 ## Estado del trabajo
 
-Leyenda: ✅ hecho · ⏳ pendiente
+Leyenda: ✅ hecho
 
 ### Propuesta y modelo
 
@@ -85,8 +85,8 @@ Leyenda: ✅ hecho · ⏳ pendiente
 | 36 | Minutas y seguimiento del proyecto | `docs/gestion` | #22 | Tiziano | ✅ |
 | 40 | Cierre de la entrega: URLs de Vercel y Render, documentación al día | `docs/cierre-entrega` | #30 | Tiziano | ✅ |
 | 37 | Video de demostración | `docs/video-link` | #31 | Ambos | ✅ |
-| 38 | Envío del formulario de la cátedra | — | — | Tiziano | ⏳ |
+| 38 | Envío del formulario de la cátedra | — | — | Tiziano | ✅ |
 
 El detalle de cada pull request está en [pull-requests.md](pull-requests.md), y el recorrido cronológico en [minutas/](minutas/).
 
-Lo que queda para después de la defensa está en [pendientes.md](pendientes.md).
+Las mejoras que quedaron identificadas están en [pendientes.md](pendientes.md).
